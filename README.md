@@ -24,8 +24,4 @@ Bu proje aşağıdaki donanım ve yazılım ortamında geliştirilmiştir:
 | **İşletim Sistemi** | Windows 11 |
 | **IDE / Geliştirme Ortamı** | Apache NetBeans (Java) |
 
-## Kurulum ve Çalıştırma
 
-1. Depoyu bilgisayarınıza klonlayın veya ZIP olarak indirin:
-   ```bash
-   git clone [https://github.com/25020091007EnisOngencc/OOP-SEPET-ARAYUZU.git](https://github.com/25020091007EnisOngencc/OOP-SEPET-ARAYUZU.git)
